@@ -161,7 +161,7 @@ print(me.motto())
 ## 💼 Work Experience
 
 <details>
-<summary><b>🏗️ Data Analyst — Sri Sai Suriya Construction | Kumbakonam, Tamil Nadu | Feb 2026 - Aug 2026</b></summary>
+<summary><b>🏗️ Data Analyst — Sree Swetha Constructions | Kumbakonam, Tamil Nadu | Feb 2026 - Aug 2026</b></summary>
 
 <br/>
 
